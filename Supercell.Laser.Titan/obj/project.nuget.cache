@@ -1,0 +1,12 @@
+{
+  "version": 2,
+  "dgSpecHash": "itx+qtypiKk=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\colt1\\Desktop\\XBS-v69\\Supercell.Laser.Titan\\Supercell.Laser.Titan.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\colt1\\.nuget\\packages\\microsoft.netcore.app.ref\\8.0.27\\microsoft.netcore.app.ref.8.0.27.nupkg.sha512",
+    "C:\\Users\\colt1\\.nuget\\packages\\microsoft.windowsdesktop.app.ref\\8.0.27\\microsoft.windowsdesktop.app.ref.8.0.27.nupkg.sha512",
+    "C:\\Users\\colt1\\.nuget\\packages\\microsoft.aspnetcore.app.ref\\8.0.27\\microsoft.aspnetcore.app.ref.8.0.27.nupkg.sha512"
+  ],
+  "logs": []
+}

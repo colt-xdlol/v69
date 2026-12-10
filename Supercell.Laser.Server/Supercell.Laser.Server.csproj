@@ -1,0 +1,11 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="../Supercell.Laser.Logic/Supercell.Laser.Logic.csproj" />
+    <ProjectReference Include="../Supercell.Laser.Titan/Supercell.Laser.Titan.csproj" />
+    <PackageReference Include="MySql.Data" Version="9.6.0" />
+    <None Include="../Supercell.Laser.Logic/Assets/**/*" Link="Assets/%(RecursiveDir)%(Filename)%(Extension)" CopyToOutputDirectory="PreserveNewest" CopyToPublishDirectory="PreserveNewest" />
+  </ItemGroup>
+</Project>

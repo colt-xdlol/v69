@@ -1,0 +1,15 @@
+C:\Users\colt1\Desktop\XBS-v69\Supercell.Laser.Logic\bin\Debug\net8.0\Supercell.Laser.Logic.deps.json
+C:\Users\colt1\Desktop\XBS-v69\Supercell.Laser.Logic\bin\Debug\net8.0\Supercell.Laser.Logic.dll
+C:\Users\colt1\Desktop\XBS-v69\Supercell.Laser.Logic\bin\Debug\net8.0\Supercell.Laser.Logic.pdb
+C:\Users\colt1\Desktop\XBS-v69\Supercell.Laser.Logic\bin\Debug\net8.0\Supercell.Laser.Titan.dll
+C:\Users\colt1\Desktop\XBS-v69\Supercell.Laser.Logic\bin\Debug\net8.0\Supercell.Laser.Titan.pdb
+C:\Users\colt1\Desktop\XBS-v69\Supercell.Laser.Logic\obj\Debug\net8.0\Supercell.Laser.Logic.csproj.AssemblyReference.cache
+C:\Users\colt1\Desktop\XBS-v69\Supercell.Laser.Logic\obj\Debug\net8.0\Supercell.Laser.Logic.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\colt1\Desktop\XBS-v69\Supercell.Laser.Logic\obj\Debug\net8.0\Supercell.Laser.Logic.AssemblyInfoInputs.cache
+C:\Users\colt1\Desktop\XBS-v69\Supercell.Laser.Logic\obj\Debug\net8.0\Supercell.Laser.Logic.AssemblyInfo.cs
+C:\Users\colt1\Desktop\XBS-v69\Supercell.Laser.Logic\obj\Debug\net8.0\Supercell.Laser.Logic.csproj.CoreCompileInputs.cache
+C:\Users\colt1\Desktop\XBS-v69\Supercell.Laser.Logic\obj\Debug\net8.0\Supercel.C76E18F5.Up2Date
+C:\Users\colt1\Desktop\XBS-v69\Supercell.Laser.Logic\obj\Debug\net8.0\Supercell.Laser.Logic.dll
+C:\Users\colt1\Desktop\XBS-v69\Supercell.Laser.Logic\obj\Debug\net8.0\refint\Supercell.Laser.Logic.dll
+C:\Users\colt1\Desktop\XBS-v69\Supercell.Laser.Logic\obj\Debug\net8.0\Supercell.Laser.Logic.pdb
+C:\Users\colt1\Desktop\XBS-v69\Supercell.Laser.Logic\obj\Debug\net8.0\ref\Supercell.Laser.Logic.dll

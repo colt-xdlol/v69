@@ -1,0 +1,161 @@
+[2026-12-06 19:29:03.460 UTC] [INFO] [thread 1] MenuGateway.cs:30 Run: Supercell.Laser V69.229: TCP 9339, UDP 9339
+[2026-12-06 19:40:20.375 UTC] [WARN] [thread 3] MessageManager.cs:160 Dispatch: Unhandled message 10110 from player 1
+[2026-12-06 19:40:20.586 UTC] [WARN] [thread 3] MessageManager.cs:160 Dispatch: Unhandled message 39004 from player 1
+[2026-12-06 19:40:20.756 UTC] [WARN] [thread 3] MessageManager.cs:160 Dispatch: Unhandled message 10110 from player 1
+[2026-12-06 19:40:20.772 UTC] [WARN] [thread 3] MessageManager.cs:160 Dispatch: Unhandled message 10110 from player 1
+[2026-12-06 19:40:20.791 UTC] [WARN] [thread 3] MessageManager.cs:160 Dispatch: Unhandled message 10110 from player 1
+[2026-12-06 19:40:21.889 UTC] [WARN] [thread 3] MessageManager.cs:160 Dispatch: Unhandled message 10110 from player 1
+[2026-12-06 19:40:21.911 UTC] [WARN] [thread 3] MessageManager.cs:160 Dispatch: Unhandled message 10113 from player 1
+[2026-12-06 19:40:21.949 UTC] [WARN] [thread 3] MessageManager.cs:160 Dispatch: Unhandled message 10110 from player 1
+[2026-12-06 19:40:21.970 UTC] [WARN] [thread 3] MessageManager.cs:160 Dispatch: Unhandled message 10110 from player 1
+[2026-12-06 19:40:21.975 UTC] [WARN] [thread 3] MessageManager.cs:160 Dispatch: Unhandled message 10110 from player 1
+[2026-12-06 19:40:27.667 UTC] [WARN] [thread 3] MessageManager.cs:160 Dispatch: Unhandled message 10110 from player 1
+[2026-12-06 19:40:27.883 UTC] [INFO] [thread 3] HomeGameListener.cs:22 Info: Command 567 8 1
+[2026-12-06 19:40:48.555 UTC] [WARN] [thread 3] MessageManager.cs:160 Dispatch: Unhandled message 10110 from player 1
+[2026-12-06 19:40:48.561 UTC] [WARN] [thread 3] MessageManager.cs:160 Dispatch: Unhandled message 10110 from player 1
+[2026-12-06 19:40:50.184 UTC] [INFO] [thread 3] HomeGameListener.cs:13 ClaimReward: Reward claim trophy world index=1: Claimed, Trophy World 1: drop 24 x200, player=1
+[2026-12-06 19:41:23.071 UTC] [WARN] [thread 9] MessageManager.cs:160 Dispatch: Unhandled message 10110 from player 1
+[2026-12-06 19:41:23.267 UTC] [WARN] [thread 9] MessageManager.cs:160 Dispatch: Unhandled message 39004 from player 1
+[2026-12-06 19:41:23.389 UTC] [WARN] [thread 9] MessageManager.cs:160 Dispatch: Unhandled message 10110 from player 1
+[2026-12-06 19:41:23.410 UTC] [WARN] [thread 9] MessageManager.cs:160 Dispatch: Unhandled message 10110 from player 1
+[2026-12-06 19:41:23.469 UTC] [WARN] [thread 9] MessageManager.cs:160 Dispatch: Unhandled message 10110 from player 1
+[2026-12-06 19:41:25.562 UTC] [WARN] [thread 9] MessageManager.cs:160 Dispatch: Unhandled message 10110 from player 1
+[2026-12-06 19:41:25.754 UTC] [WARN] [thread 9] MessageManager.cs:160 Dispatch: Unhandled message 38101 from player 1
+[2026-12-06 19:41:25.755 UTC] [WARN] [thread 9] MessageManager.cs:160 Dispatch: Unhandled message 38101 from player 1
+[2026-12-06 19:41:25.756 UTC] [WARN] [thread 9] MessageManager.cs:160 Dispatch: Unhandled message 38101 from player 1
+[2026-12-06 19:41:25.757 UTC] [WARN] [thread 9] MessageManager.cs:160 Dispatch: Unhandled message 38101 from player 1
+[2026-12-06 19:41:25.760 UTC] [WARN] [thread 9] MessageManager.cs:160 Dispatch: Unhandled message 38101 from player 1
+[2026-12-06 19:41:25.762 UTC] [WARN] [thread 9] MessageManager.cs:160 Dispatch: Unhandled message 38101 from player 1
+[2026-12-06 19:41:25.764 UTC] [WARN] [thread 9] MessageManager.cs:160 Dispatch: Unhandled message 38101 from player 1
+[2026-12-06 19:41:25.765 UTC] [WARN] [thread 9] MessageManager.cs:160 Dispatch: Unhandled message 38101 from player 1
+[2026-12-06 19:41:25.767 UTC] [WARN] [thread 9] MessageManager.cs:160 Dispatch: Unhandled message 10110 from player 1
+[2026-12-06 19:41:25.777 UTC] [WARN] [thread 9] MessageManager.cs:160 Dispatch: Unhandled message 10110 from player 1
+[2026-12-06 19:41:25.991 UTC] [WARN] [thread 9] MessageManager.cs:160 Dispatch: Unhandled message 10110 from player 1
+[2026-12-06 19:41:25.997 UTC] [WARN] [thread 9] MessageManager.cs:160 Dispatch: Unhandled message 10113 from player 1
+[2026-12-06 19:46:37.151 UTC] [INFO] [thread 1] MenuGateway.cs:30 Run: Supercell.Laser V69.229: TCP 9339, UDP 9339
+[2026-12-06 19:46:52.587 UTC] [WARN] [thread 7] MessageManager.cs:167 Dispatch: Unhandled message 10110 from player 1
+[2026-12-06 19:46:52.739 UTC] [WARN] [thread 7] MessageManager.cs:167 Dispatch: Unhandled message 39004 from player 1
+[2026-12-06 19:46:52.909 UTC] [WARN] [thread 7] MessageManager.cs:167 Dispatch: Unhandled message 10110 from player 1
+[2026-12-06 19:46:52.943 UTC] [WARN] [thread 7] MessageManager.cs:167 Dispatch: Unhandled message 10110 from player 1
+[2026-12-06 19:46:53.058 UTC] [WARN] [thread 7] MessageManager.cs:167 Dispatch: Unhandled message 10110 from player 1
+[2026-12-06 19:46:53.074 UTC] [WARN] [thread 7] MessageManager.cs:167 Dispatch: Unhandled message 10110 from player 1
+[2026-12-06 19:46:53.077 UTC] [WARN] [thread 7] MessageManager.cs:167 Dispatch: Unhandled message 10110 from player 1
+[2026-12-06 19:46:54.788 UTC] [WARN] [thread 7] MessageManager.cs:167 Dispatch: Unhandled message 10110 from player 1
+[2026-12-06 19:46:54.796 UTC] [WARN] [thread 7] MessageManager.cs:167 Dispatch: Unhandled message 10113 from player 1
+[2026-12-06 19:46:54.935 UTC] [WARN] [thread 7] MessageManager.cs:167 Dispatch: Unhandled message 10110 from player 1
+[2026-12-06 19:46:57.095 UTC] [WARN] [thread 7] MessageManager.cs:167 Dispatch: Unhandled message 10110 from player 1
+[2026-12-06 19:46:57.254 UTC] [INFO] [thread 7] MessageManager.cs:122 Dispatch: Matchmaking request: player=1, bytes=7
+[2026-12-06 19:47:07.354 UTC] [INFO] [thread 7] ArenaBattles.cs:84 Begin: V69 arena created: mode=6, location=944, humans=1, bots=9
+[2026-12-06 19:47:07.420 UTC] [WARN] [thread 7] MessageManager.cs:167 Dispatch: Unhandled message 10110 from player 1
+[2026-12-06 19:47:07.499 UTC] [INFO] [thread 7] MessageManager.cs:45 Dispatch: Battle UDP info request: player=1, activeBattle=True
+[2026-12-06 19:47:27.386 UTC] [INFO] [thread 5] ArenaBattles.cs:261 SendResult: V69 battle result: player=1, mode=6, winner=, rank=0, frames udp=0 tcp=399, lastInput=-1
+[2026-12-06 19:47:27.387 UTC] [INFO] [thread 5] ArenaBattles.cs:177 TickOnce: V69 arena ended: tick=0, started=False, winner=
+[2026-12-06 19:58:38.482 UTC] [INFO] [thread 1] MenuGateway.cs:30 Run: Supercell.Laser V69.229: TCP 9339, UDP 9339
+[2026-12-06 19:58:55.565 UTC] [WARN] [thread 7] MessageManager.cs:167 Dispatch: Unhandled message 10110 from player 1
+[2026-12-06 19:58:55.743 UTC] [WARN] [thread 7] MessageManager.cs:167 Dispatch: Unhandled message 39004 from player 1
+[2026-12-06 19:58:55.895 UTC] [WARN] [thread 7] MessageManager.cs:167 Dispatch: Unhandled message 10110 from player 1
+[2026-12-06 19:58:55.906 UTC] [WARN] [thread 7] MessageManager.cs:167 Dispatch: Unhandled message 10110 from player 1
+[2026-12-06 19:58:56.020 UTC] [WARN] [thread 7] MessageManager.cs:167 Dispatch: Unhandled message 10110 from player 1
+[2026-12-06 19:58:57.720 UTC] [WARN] [thread 7] MessageManager.cs:167 Dispatch: Unhandled message 10110 from player 1
+[2026-12-06 19:58:57.730 UTC] [WARN] [thread 7] MessageManager.cs:167 Dispatch: Unhandled message 10113 from player 1
+[2026-12-06 19:58:57.792 UTC] [WARN] [thread 7] MessageManager.cs:167 Dispatch: Unhandled message 10110 from player 1
+[2026-12-06 19:58:57.798 UTC] [WARN] [thread 7] MessageManager.cs:164 Dispatch: Unknown V69 message 38101: player=1, length=76, sample=0000000D4575726F70652F4D6F73636F77000000103965383364346263336362
+[2026-12-06 19:58:57.799 UTC] [WARN] [thread 7] MessageManager.cs:164 Dispatch: Unknown V69 message 38101: player=1, length=77, sample=0000000D4575726F70652F4D6F73636F77000000103965383364346263336362
+[2026-12-06 19:58:57.802 UTC] [WARN] [thread 7] MessageManager.cs:164 Dispatch: Unknown V69 message 38101: player=1, length=76, sample=0000000D4575726F70652F4D6F73636F77000000103965383364346263336362
+[2026-12-06 19:58:57.804 UTC] [WARN] [thread 7] MessageManager.cs:164 Dispatch: Unknown V69 message 38101: player=1, length=80, sample=0000000D4575726F70652F4D6F73636F77000000103965383364346263336362
+[2026-12-06 19:58:57.807 UTC] [WARN] [thread 7] MessageManager.cs:164 Dispatch: Unknown V69 message 38101: player=1, length=76, sample=0000000D4575726F70652F4D6F73636F77000000103965383364346263336362
+[2026-12-06 19:58:57.808 UTC] [WARN] [thread 7] MessageManager.cs:164 Dispatch: Unknown V69 message 38101: player=1, length=77, sample=0000000D4575726F70652F4D6F73636F77000000103965383364346263336362
+[2026-12-06 19:58:57.811 UTC] [WARN] [thread 7] MessageManager.cs:164 Dispatch: Unknown V69 message 38101: player=1, length=76, sample=0000000D4575726F70652F4D6F73636F77000000103965383364346263336362
+[2026-12-06 19:58:57.814 UTC] [WARN] [thread 7] MessageManager.cs:164 Dispatch: Unknown V69 message 38101: player=1, length=80, sample=0000000D4575726F70652F4D6F73636F77000000103965383364346263336362
+[2026-12-06 19:58:57.954 UTC] [WARN] [thread 7] MessageManager.cs:167 Dispatch: Unhandled message 10110 from player 1
+[2026-12-06 19:58:57.966 UTC] [WARN] [thread 7] MessageManager.cs:167 Dispatch: Unhandled message 10110 from player 1
+[2026-12-06 19:59:05.919 UTC] [WARN] [thread 7] MessageManager.cs:167 Dispatch: Unhandled message 10110 from player 1
+[2026-12-06 19:59:05.936 UTC] [INFO] [thread 7] MessageManager.cs:122 Dispatch: Matchmaking request: player=1, bytes=7
+[2026-12-06 19:59:15.989 UTC] [INFO] [thread 7] ArenaBattles.cs:107 SendInfo: V69 arena UDP endpoint: player=1, address=192.168.0.112, port=9339
+[2026-12-06 19:59:15.990 UTC] [INFO] [thread 7] ArenaBattles.cs:84 Begin: V69 arena created: mode=6, location=944, humans=1, bots=9
+[2026-12-06 19:59:16.057 UTC] [WARN] [thread 7] MessageManager.cs:167 Dispatch: Unhandled message 10110 from player 1
+[2026-12-06 19:59:16.192 UTC] [INFO] [thread 7] ArenaBattles.cs:107 SendInfo: V69 arena UDP endpoint: player=1, address=192.168.0.112, port=9339
+[2026-12-06 19:59:16.193 UTC] [INFO] [thread 7] MessageManager.cs:45 Dispatch: Battle UDP info request: player=1, activeBattle=True
+[2026-12-06 19:59:35.935 UTC] [INFO] [thread 5] ArenaBattles.cs:267 SendResult: V69 battle result: player=1, mode=6, winner=, rank=0, frames udp=0 tcp=399, lastInput=-1
+[2026-12-06 19:59:35.936 UTC] [INFO] [thread 5] ArenaBattles.cs:183 TickOnce: V69 arena ended: tick=0, started=False, winner=
+[2026-12-06 20:05:48.789 UTC] [INFO] [thread 1] MenuGateway.cs:30 Run: Supercell.Laser V69.229: TCP 9339, UDP 9339
+[2026-12-06 20:06:02.292 UTC] [WARN] [thread 7] MessageManager.cs:167 Dispatch: Unhandled message 10110 from player 1
+[2026-12-06 20:06:02.418 UTC] [WARN] [thread 7] MessageManager.cs:167 Dispatch: Unhandled message 39004 from player 1
+[2026-12-06 20:06:02.548 UTC] [WARN] [thread 7] MessageManager.cs:167 Dispatch: Unhandled message 10110 from player 1
+[2026-12-06 20:06:02.558 UTC] [WARN] [thread 7] MessageManager.cs:167 Dispatch: Unhandled message 10110 from player 1
+[2026-12-06 20:06:02.645 UTC] [WARN] [thread 7] MessageManager.cs:167 Dispatch: Unhandled message 10110 from player 1
+[2026-12-06 20:06:04.051 UTC] [WARN] [thread 7] MessageManager.cs:167 Dispatch: Unhandled message 10110 from player 1
+[2026-12-06 20:06:04.058 UTC] [WARN] [thread 7] MessageManager.cs:167 Dispatch: Unhandled message 10113 from player 1
+[2026-12-06 20:06:04.104 UTC] [WARN] [thread 7] MessageManager.cs:164 Dispatch: Unknown V69 message 38101: player=1, length=76, sample=0000000D4575726F70652F4D6F73636F77000000103965383364346263336362
+[2026-12-06 20:06:04.105 UTC] [WARN] [thread 7] MessageManager.cs:164 Dispatch: Unknown V69 message 38101: player=1, length=77, sample=0000000D4575726F70652F4D6F73636F77000000103965383364346263336362
+[2026-12-06 20:06:04.107 UTC] [WARN] [thread 7] MessageManager.cs:164 Dispatch: Unknown V69 message 38101: player=1, length=76, sample=0000000D4575726F70652F4D6F73636F77000000103965383364346263336362
+[2026-12-06 20:06:04.109 UTC] [WARN] [thread 7] MessageManager.cs:164 Dispatch: Unknown V69 message 38101: player=1, length=80, sample=0000000D4575726F70652F4D6F73636F77000000103965383364346263336362
+[2026-12-06 20:06:04.112 UTC] [WARN] [thread 7] MessageManager.cs:164 Dispatch: Unknown V69 message 38101: player=1, length=76, sample=0000000D4575726F70652F4D6F73636F77000000103965383364346263336362
+[2026-12-06 20:06:04.113 UTC] [WARN] [thread 7] MessageManager.cs:164 Dispatch: Unknown V69 message 38101: player=1, length=77, sample=0000000D4575726F70652F4D6F73636F77000000103965383364346263336362
+[2026-12-06 20:06:04.115 UTC] [WARN] [thread 7] MessageManager.cs:164 Dispatch: Unknown V69 message 38101: player=1, length=76, sample=0000000D4575726F70652F4D6F73636F77000000103965383364346263336362
+[2026-12-06 20:06:04.117 UTC] [WARN] [thread 7] MessageManager.cs:164 Dispatch: Unknown V69 message 38101: player=1, length=80, sample=0000000D4575726F70652F4D6F73636F77000000103965383364346263336362
+[2026-12-06 20:06:04.119 UTC] [WARN] [thread 7] MessageManager.cs:167 Dispatch: Unhandled message 10110 from player 1
+[2026-12-06 20:06:04.228 UTC] [WARN] [thread 7] MessageManager.cs:167 Dispatch: Unhandled message 10110 from player 1
+[2026-12-06 20:06:04.236 UTC] [WARN] [thread 7] MessageManager.cs:167 Dispatch: Unhandled message 10110 from player 1
+[2026-12-06 20:06:08.097 UTC] [WARN] [thread 7] MessageManager.cs:167 Dispatch: Unhandled message 10110 from player 1
+[2026-12-06 20:06:08.117 UTC] [INFO] [thread 7] MessageManager.cs:122 Dispatch: Matchmaking request: player=1, bytes=7
+[2026-12-06 20:06:18.169 UTC] [INFO] [thread 7] ArenaBattles.cs:107 SendInfo: V69 arena UDP endpoint: player=1, address=192.168.0.112, port=9339
+[2026-12-06 20:06:18.171 UTC] [INFO] [thread 7] ArenaBattles.cs:84 Begin: V69 arena created: mode=6, location=944, humans=1, bots=9
+[2026-12-06 20:06:18.241 UTC] [WARN] [thread 7] MessageManager.cs:167 Dispatch: Unhandled message 10110 from player 1
+[2026-12-06 20:06:18.289 UTC] [INFO] [thread 7] ArenaBattles.cs:107 SendInfo: V69 arena UDP endpoint: player=1, address=192.168.0.112, port=9339
+[2026-12-06 20:06:18.290 UTC] [INFO] [thread 7] MessageManager.cs:45 Dispatch: Battle UDP info request: player=1, activeBattle=True
+[2026-12-06 20:06:36.149 UTC] [INFO] [thread 5] ArenaBattles.cs:185 TickOnce: V69 arena ended: tick=0, started=False, winner=
+[2026-12-06 20:25:29.853 UTC] [INFO] [thread 1] MenuGateway.cs:30 Run: Supercell.Laser V69.229: TCP 9339, UDP 9339
+[2026-12-06 20:25:46.240 UTC] [WARN] [thread 7] MessageManager.cs:167 Dispatch: Unhandled message 10110 from player 1
+[2026-12-06 20:25:46.413 UTC] [WARN] [thread 7] MessageManager.cs:167 Dispatch: Unhandled message 39004 from player 1
+[2026-12-06 20:25:46.558 UTC] [WARN] [thread 7] MessageManager.cs:167 Dispatch: Unhandled message 10110 from player 1
+[2026-12-06 20:25:46.565 UTC] [WARN] [thread 7] MessageManager.cs:167 Dispatch: Unhandled message 10110 from player 1
+[2026-12-06 20:25:46.665 UTC] [WARN] [thread 7] MessageManager.cs:167 Dispatch: Unhandled message 10110 from player 1
+[2026-12-06 20:25:48.270 UTC] [WARN] [thread 7] MessageManager.cs:167 Dispatch: Unhandled message 10110 from player 1
+[2026-12-06 20:25:48.279 UTC] [WARN] [thread 7] MessageManager.cs:167 Dispatch: Unhandled message 10113 from player 1
+[2026-12-06 20:25:48.323 UTC] [WARN] [thread 7] MessageManager.cs:167 Dispatch: Unhandled message 10110 from player 1
+[2026-12-06 20:25:48.332 UTC] [WARN] [thread 7] MessageManager.cs:164 Dispatch: Unknown V69 message 38101: player=1, length=76, sample=0000000D4575726F70652F4D6F73636F77000000103965383364346263336362
+[2026-12-06 20:25:48.374 UTC] [WARN] [thread 7] MessageManager.cs:164 Dispatch: Unknown V69 message 38101: player=1, length=77, sample=0000000D4575726F70652F4D6F73636F77000000103965383364346263336362
+[2026-12-06 20:25:48.506 UTC] [WARN] [thread 7] MessageManager.cs:164 Dispatch: Unknown V69 message 38101: player=1, length=76, sample=0000000D4575726F70652F4D6F73636F77000000103965383364346263336362
+[2026-12-06 20:25:48.518 UTC] [WARN] [thread 7] MessageManager.cs:164 Dispatch: Unknown V69 message 38101: player=1, length=80, sample=0000000D4575726F70652F4D6F73636F77000000103965383364346263336362
+[2026-12-06 20:25:48.519 UTC] [WARN] [thread 7] MessageManager.cs:164 Dispatch: Unknown V69 message 38101: player=1, length=76, sample=0000000D4575726F70652F4D6F73636F77000000103965383364346263336362
+[2026-12-06 20:25:48.522 UTC] [WARN] [thread 7] MessageManager.cs:164 Dispatch: Unknown V69 message 38101: player=1, length=77, sample=0000000D4575726F70652F4D6F73636F77000000103965383364346263336362
+[2026-12-06 20:25:48.523 UTC] [WARN] [thread 7] MessageManager.cs:164 Dispatch: Unknown V69 message 38101: player=1, length=76, sample=0000000D4575726F70652F4D6F73636F77000000103965383364346263336362
+[2026-12-06 20:25:48.525 UTC] [WARN] [thread 7] MessageManager.cs:164 Dispatch: Unknown V69 message 38101: player=1, length=80, sample=0000000D4575726F70652F4D6F73636F77000000103965383364346263336362
+[2026-12-06 20:25:48.526 UTC] [WARN] [thread 7] MessageManager.cs:167 Dispatch: Unhandled message 10110 from player 1
+[2026-12-06 20:25:48.528 UTC] [WARN] [thread 7] MessageManager.cs:167 Dispatch: Unhandled message 10110 from player 1
+[2026-12-06 20:25:51.413 UTC] [WARN] [thread 7] MessageManager.cs:167 Dispatch: Unhandled message 10110 from player 1
+[2026-12-06 20:25:51.435 UTC] [INFO] [thread 7] MessageManager.cs:122 Dispatch: Matchmaking request: player=1, bytes=7
+[2026-12-06 20:26:01.504 UTC] [INFO] [thread 7] ArenaBattles.cs:107 SendInfo: V69 arena UDP endpoint: player=1, address=192.168.0.112, port=9339
+[2026-12-06 20:26:01.507 UTC] [INFO] [thread 7] ArenaBattles.cs:84 Begin: V69 arena created: mode=6, location=944, humans=1, bots=9
+[2026-12-06 20:26:01.564 UTC] [WARN] [thread 7] MessageManager.cs:167 Dispatch: Unhandled message 10110 from player 1
+[2026-12-06 20:26:01.631 UTC] [INFO] [thread 7] ArenaBattles.cs:107 SendInfo: V69 arena UDP endpoint: player=1, address=192.168.0.112, port=9339
+[2026-12-06 20:26:01.632 UTC] [INFO] [thread 7] MessageManager.cs:45 Dispatch: Battle UDP info request: player=1, activeBattle=True
+[2026-12-06 20:26:21.402 UTC] [INFO] [thread 5] ArenaBattles.cs:276 SendResult: V69 battle result: player=1, mode=6, winner=, rank=0, frames udp=0 tcp=399, lastInput=-1
+[2026-12-06 20:26:21.403 UTC] [INFO] [thread 5] ArenaBattles.cs:192 TickOnce: V69 arena ended: tick=0, started=False, winner=
+[2026-12-06 21:08:12.244 UTC] [INFO] [thread 1] MenuGateway.cs:30 Run: Supercell.Laser V69.229: TCP 9339, UDP 9339
+[2026-12-06 21:08:44.649 UTC] [WARN] [thread 3] MessageManager.cs:167 Dispatch: Unhandled message 10110 from player 1
+[2026-12-06 21:08:44.837 UTC] [WARN] [thread 3] MessageManager.cs:167 Dispatch: Unhandled message 39004 from player 1
+[2026-12-06 21:08:44.993 UTC] [WARN] [thread 3] MessageManager.cs:167 Dispatch: Unhandled message 10110 from player 1
+[2026-12-06 21:08:45.004 UTC] [WARN] [thread 3] MessageManager.cs:167 Dispatch: Unhandled message 10110 from player 1
+[2026-12-06 21:08:45.089 UTC] [WARN] [thread 3] MessageManager.cs:167 Dispatch: Unhandled message 10110 from player 1
+[2026-12-06 21:08:46.448 UTC] [WARN] [thread 3] MessageManager.cs:167 Dispatch: Unhandled message 10110 from player 1
+[2026-12-06 21:08:46.459 UTC] [WARN] [thread 3] MessageManager.cs:167 Dispatch: Unhandled message 10113 from player 1
+[2026-12-06 21:08:46.509 UTC] [WARN] [thread 3] MessageManager.cs:164 Dispatch: Unknown V69 message 38101: player=1, length=76, sample=0000000D4575726F70652F4D6F73636F77000000103965383364346263336362
+[2026-12-06 21:08:46.510 UTC] [WARN] [thread 3] MessageManager.cs:164 Dispatch: Unknown V69 message 38101: player=1, length=77, sample=0000000D4575726F70652F4D6F73636F77000000103965383364346263336362
+[2026-12-06 21:08:46.511 UTC] [WARN] [thread 3] MessageManager.cs:164 Dispatch: Unknown V69 message 38101: player=1, length=76, sample=0000000D4575726F70652F4D6F73636F77000000103965383364346263336362
+[2026-12-06 21:08:46.512 UTC] [WARN] [thread 3] MessageManager.cs:164 Dispatch: Unknown V69 message 38101: player=1, length=80, sample=0000000D4575726F70652F4D6F73636F77000000103965383364346263336362
+[2026-12-06 21:08:46.515 UTC] [WARN] [thread 3] MessageManager.cs:164 Dispatch: Unknown V69 message 38101: player=1, length=76, sample=0000000D4575726F70652F4D6F73636F77000000103965383364346263336362
+[2026-12-06 21:08:46.516 UTC] [WARN] [thread 3] MessageManager.cs:164 Dispatch: Unknown V69 message 38101: player=1, length=77, sample=0000000D4575726F70652F4D6F73636F77000000103965383364346263336362
+[2026-12-06 21:08:46.518 UTC] [WARN] [thread 3] MessageManager.cs:164 Dispatch: Unknown V69 message 38101: player=1, length=76, sample=0000000D4575726F70652F4D6F73636F77000000103965383364346263336362
+[2026-12-06 21:08:46.519 UTC] [WARN] [thread 3] MessageManager.cs:164 Dispatch: Unknown V69 message 38101: player=1, length=80, sample=0000000D4575726F70652F4D6F73636F77000000103965383364346263336362
+[2026-12-06 21:08:46.520 UTC] [WARN] [thread 3] MessageManager.cs:167 Dispatch: Unhandled message 10110 from player 1
+[2026-12-06 21:08:46.537 UTC] [WARN] [thread 3] MessageManager.cs:167 Dispatch: Unhandled message 10110 from player 1
+[2026-12-06 21:08:46.544 UTC] [WARN] [thread 3] MessageManager.cs:167 Dispatch: Unhandled message 10110 from player 1
+[2026-12-06 21:09:01.283 UTC] [WARN] [thread 3] MessageManager.cs:167 Dispatch: Unhandled message 10110 from player 1
+[2026-12-06 21:09:01.304 UTC] [INFO] [thread 3] MessageManager.cs:122 Dispatch: Matchmaking request: player=1, bytes=7
+[2026-12-06 21:09:11.357 UTC] [INFO] [thread 3] ArenaBattles.cs:110 SendInfo: V69 arena UDP endpoint: player=1, address=192.168.0.112, port=9339, session=646E773297AB3476
+[2026-12-06 21:09:11.359 UTC] [INFO] [thread 3] ArenaBattles.cs:84 Begin: V69 arena created: mode=6, location=944, humans=1, bots=9
+[2026-12-06 21:09:11.424 UTC] [WARN] [thread 3] MessageManager.cs:167 Dispatch: Unhandled message 10110 from player 1
+[2026-12-06 21:09:11.496 UTC] [INFO] [thread 3] ArenaBattles.cs:110 SendInfo: V69 arena UDP endpoint: player=1, address=192.168.0.112, port=9339, session=646E773297AB3476
+[2026-12-06 21:09:11.497 UTC] [INFO] [thread 3] MessageManager.cs:45 Dispatch: Battle UDP info request: player=1, activeBattle=True

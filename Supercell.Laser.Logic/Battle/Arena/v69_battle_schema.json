@@ -1,0 +1,1286 @@
+{
+  "3": {
+    "prefix": [
+      {
+        "kind": "positive",
+        "width": 21,
+        "field": "0x11c",
+        "value": 1000000,
+        "semantic": "own_id"
+      },
+      {
+        "kind": "positive",
+        "width": 21,
+        "field": "0x11d",
+        "value": 0,
+        "semantic": "zero"
+      },
+      {
+        "kind": "flag",
+        "width": 1,
+        "field": "0x11e",
+        "value": 0,
+        "semantic": "zero"
+      },
+      {
+        "kind": "flag",
+        "width": 1,
+        "field": "0x121",
+        "value": 0,
+        "semantic": "zero"
+      },
+      {
+        "kind": "flag",
+        "width": 1,
+        "field": "0x12d",
+        "value": 0,
+        "semantic": "zero"
+      },
+      {
+        "kind": "signed",
+        "width": 5,
+        "field": "0x12e",
+        "value": -1,
+        "semantic": "zero"
+      },
+      {
+        "kind": "flag",
+        "width": 1,
+        "field": "0x12f",
+        "value": 0,
+        "semantic": "zero"
+      },
+      {
+        "kind": "flag",
+        "width": 1,
+        "field": "0x12f",
+        "value": 0,
+        "semantic": "zero"
+      },
+      {
+        "kind": "flag",
+        "width": 1,
+        "field": "0x12f",
+        "value": 0,
+        "semantic": "zero"
+      },
+      {
+        "kind": "flag",
+        "width": 1,
+        "field": "0x12f",
+        "value": 0,
+        "semantic": "zero"
+      }
+    ],
+    "map_tail": [
+      {
+        "kind": "zero",
+        "width": 4,
+        "field": "0x19b",
+        "value": 0,
+        "semantic": "zero"
+      },
+      {
+        "kind": "zero",
+        "width": 4,
+        "field": "0x131",
+        "value": 0,
+        "semantic": "zero"
+      },
+      {
+        "kind": "zero",
+        "width": 4,
+        "field": "0x133",
+        "value": 0,
+        "semantic": "zero"
+      }
+    ],
+    "own_player": [
+      {
+        "kind": "positive",
+        "width": 12,
+        "field": "0x139",
+        "value": 0,
+        "semantic": "zero"
+      },
+      {
+        "kind": "positive",
+        "width": 3,
+        "field": "0x13a",
+        "value": 0,
+        "semantic": "zero"
+      },
+      {
+        "kind": "positive",
+        "width": 13,
+        "field": "0x13b",
+        "value": 0,
+        "semantic": "zero"
+      },
+      {
+        "kind": "flag",
+        "width": 1,
+        "field": "0x13c",
+        "value": 0,
+        "semantic": "zero"
+      },
+      {
+        "kind": "flag",
+        "width": 1,
+        "field": "0x13d",
+        "value": 0,
+        "semantic": "zero"
+      },
+      {
+        "kind": "zero",
+        "width": 3,
+        "field": "0x13e",
+        "value": 0,
+        "semantic": "zero"
+      },
+      {
+        "kind": "flag",
+        "width": 1,
+        "field": "0x141",
+        "value": 0,
+        "semantic": "zero"
+      }
+    ],
+    "player": [
+      {
+        "kind": "positive",
+        "width": 6,
+        "field": "0x144",
+        "value": 0,
+        "semantic": "zero"
+      },
+      {
+        "kind": "flag",
+        "width": 1,
+        "field": "0x145",
+        "value": 0,
+        "semantic": "zero"
+      },
+      {
+        "kind": "flag",
+        "width": 1,
+        "field": "0x146",
+        "value": 0,
+        "semantic": "zero"
+      },
+      {
+        "kind": "flag",
+        "width": 1,
+        "field": "0x148",
+        "value": 1,
+        "semantic": "zero"
+      },
+      {
+        "kind": "flag",
+        "width": 1,
+        "field": "0x149",
+        "value": 0,
+        "semantic": "zero"
+      },
+      {
+        "kind": "flag",
+        "width": 1,
+        "field": "0x14a",
+        "value": 0,
+        "semantic": "zero"
+      },
+      {
+        "kind": "flag",
+        "width": 1,
+        "field": "0x14d",
+        "value": 0,
+        "semantic": "zero"
+      },
+      {
+        "kind": "flag",
+        "width": 1,
+        "field": "0x150",
+        "value": 0,
+        "semantic": "zero"
+      },
+      {
+        "kind": "flag",
+        "width": 1,
+        "field": "0x152",
+        "value": 0,
+        "semantic": "zero"
+      },
+      {
+        "kind": "flag",
+        "width": 1,
+        "field": "0x154",
+        "value": 0,
+        "semantic": "zero"
+      },
+      {
+        "kind": "zero",
+        "width": 3,
+        "field": "0x155",
+        "value": 0,
+        "semantic": "zero"
+      },
+      {
+        "kind": "flag",
+        "width": 1,
+        "field": "0x156",
+        "value": 0,
+        "semantic": "zero"
+      },
+      {
+        "kind": "flag",
+        "width": 1,
+        "field": "0x157",
+        "value": 0,
+        "semantic": "zero"
+      },
+      {
+        "kind": "flag",
+        "width": 1,
+        "field": "0x158",
+        "value": 0,
+        "semantic": "zero"
+      },
+      {
+        "kind": "flag",
+        "width": 1,
+        "field": "0x15b",
+        "value": 0,
+        "semantic": "zero"
+      },
+      {
+        "kind": "signed",
+        "width": 14,
+        "field": "0x15c",
+        "value": 0,
+        "semantic": "zero"
+      },
+      {
+        "kind": "flag",
+        "width": 1,
+        "field": "0x15d",
+        "value": 0,
+        "semantic": "zero"
+      },
+      {
+        "kind": "flag",
+        "width": 1,
+        "field": "0x203",
+        "value": 0,
+        "semantic": "zero"
+      },
+      {
+        "kind": "flag",
+        "width": 1,
+        "field": "0x204",
+        "value": 0,
+        "semantic": "zero"
+      },
+      {
+        "kind": "flag",
+        "width": 1,
+        "field": "0x15f",
+        "value": 0,
+        "semantic": "zero"
+      },
+      {
+        "kind": "signed",
+        "width": 5,
+        "field": "0x162",
+        "value": 0,
+        "semantic": "zero"
+      },
+      {
+        "kind": "flag",
+        "width": 1,
+        "field": "0x163",
+        "value": 0,
+        "semantic": "zero"
+      },
+      {
+        "kind": "flag",
+        "width": 1,
+        "field": "0x164",
+        "value": 0,
+        "semantic": "zero"
+      },
+      {
+        "kind": "flag",
+        "width": 1,
+        "field": "0x165",
+        "value": 0,
+        "semantic": "zero"
+      },
+      {
+        "kind": "signed",
+        "width": 3,
+        "field": "0x166",
+        "value": 0,
+        "semantic": "zero"
+      },
+      {
+        "kind": "signed",
+        "width": 5,
+        "field": "0x167",
+        "value": 0,
+        "semantic": "zero"
+      },
+      {
+        "kind": "flag",
+        "width": 1,
+        "field": "0x168",
+        "value": 0,
+        "semantic": "zero"
+      },
+      {
+        "kind": "flag",
+        "width": 1,
+        "field": "0x169",
+        "value": 0,
+        "semantic": "zero"
+      }
+    ],
+    "post_players": [
+      {
+        "kind": "zero",
+        "width": 4,
+        "field": "0x16a",
+        "value": 0,
+        "semantic": "zero"
+      },
+      {
+        "kind": "zero",
+        "width": 3,
+        "field": "0x16b",
+        "value": 0,
+        "semantic": "zero"
+      },
+      {
+        "kind": "zero",
+        "width": 4,
+        "field": "0x16c",
+        "value": 0,
+        "semantic": "zero"
+      }
+    ]
+  },
+  "6": {
+    "prefix": [
+      {
+        "kind": "positive",
+        "width": 21,
+        "field": "0x11c",
+        "value": 1000000,
+        "semantic": "own_id"
+      },
+      {
+        "kind": "positive",
+        "width": 21,
+        "field": "0x11d",
+        "value": 0,
+        "semantic": "zero"
+      },
+      {
+        "kind": "flag",
+        "width": 1,
+        "field": "0x11e",
+        "value": 0,
+        "semantic": "zero"
+      },
+      {
+        "kind": "flag",
+        "width": 1,
+        "field": "0x121",
+        "value": 0,
+        "semantic": "zero"
+      },
+      {
+        "kind": "flag",
+        "width": 1,
+        "field": "0x12d",
+        "value": 0,
+        "semantic": "zero"
+      },
+      {
+        "kind": "signed",
+        "width": 5,
+        "field": "0x12e",
+        "value": -1,
+        "semantic": "zero"
+      },
+      {
+        "kind": "flag",
+        "width": 1,
+        "field": "0x12f",
+        "value": 0,
+        "semantic": "zero"
+      },
+      {
+        "kind": "flag",
+        "width": 1,
+        "field": "0x12f",
+        "value": 0,
+        "semantic": "zero"
+      },
+      {
+        "kind": "flag",
+        "width": 1,
+        "field": "0x12f",
+        "value": 0,
+        "semantic": "zero"
+      },
+      {
+        "kind": "flag",
+        "width": 1,
+        "field": "0x12f",
+        "value": 0,
+        "semantic": "zero"
+      }
+    ],
+    "map_tail": [
+      {
+        "kind": "zero",
+        "width": 4,
+        "field": "0x19b",
+        "value": 0,
+        "semantic": "zero"
+      },
+      {
+        "kind": "zero",
+        "width": 4,
+        "field": "0x131",
+        "value": 0,
+        "semantic": "zero"
+      },
+      {
+        "kind": "zero",
+        "width": 4,
+        "field": "0x133",
+        "value": 0,
+        "semantic": "zero"
+      }
+    ],
+    "own_player": [
+      {
+        "kind": "positive",
+        "width": 12,
+        "field": "0x139",
+        "value": 0,
+        "semantic": "zero"
+      },
+      {
+        "kind": "positive",
+        "width": 3,
+        "field": "0x13a",
+        "value": 0,
+        "semantic": "zero"
+      },
+      {
+        "kind": "positive",
+        "width": 13,
+        "field": "0x13b",
+        "value": 0,
+        "semantic": "zero"
+      },
+      {
+        "kind": "flag",
+        "width": 1,
+        "field": "0x13c",
+        "value": 0,
+        "semantic": "zero"
+      },
+      {
+        "kind": "flag",
+        "width": 1,
+        "field": "0x13d",
+        "value": 0,
+        "semantic": "zero"
+      },
+      {
+        "kind": "zero",
+        "width": 3,
+        "field": "0x13e",
+        "value": 0,
+        "semantic": "zero"
+      },
+      {
+        "kind": "flag",
+        "width": 1,
+        "field": "0x141",
+        "value": 0,
+        "semantic": "zero"
+      }
+    ],
+    "player": [
+      {
+        "kind": "positive",
+        "width": 6,
+        "field": "0x144",
+        "value": 0,
+        "semantic": "zero"
+      },
+      {
+        "kind": "flag",
+        "width": 1,
+        "field": "0x145",
+        "value": 0,
+        "semantic": "zero"
+      },
+      {
+        "kind": "flag",
+        "width": 1,
+        "field": "0x146",
+        "value": 0,
+        "semantic": "zero"
+      },
+      {
+        "kind": "flag",
+        "width": 1,
+        "field": "0x148",
+        "value": 1,
+        "semantic": "zero"
+      },
+      {
+        "kind": "flag",
+        "width": 1,
+        "field": "0x149",
+        "value": 0,
+        "semantic": "zero"
+      },
+      {
+        "kind": "flag",
+        "width": 1,
+        "field": "0x14a",
+        "value": 0,
+        "semantic": "zero"
+      },
+      {
+        "kind": "flag",
+        "width": 1,
+        "field": "0x14d",
+        "value": 0,
+        "semantic": "zero"
+      },
+      {
+        "kind": "flag",
+        "width": 1,
+        "field": "0x150",
+        "value": 0,
+        "semantic": "zero"
+      },
+      {
+        "kind": "flag",
+        "width": 1,
+        "field": "0x152",
+        "value": 0,
+        "semantic": "zero"
+      },
+      {
+        "kind": "positive",
+        "width": 4,
+        "field": "0x153",
+        "value": 0,
+        "semantic": "zero"
+      },
+      {
+        "kind": "zero",
+        "width": 3,
+        "field": "0x155",
+        "value": 0,
+        "semantic": "zero"
+      },
+      {
+        "kind": "flag",
+        "width": 1,
+        "field": "0x156",
+        "value": 0,
+        "semantic": "zero"
+      },
+      {
+        "kind": "flag",
+        "width": 1,
+        "field": "0x157",
+        "value": 0,
+        "semantic": "zero"
+      },
+      {
+        "kind": "flag",
+        "width": 1,
+        "field": "0x158",
+        "value": 0,
+        "semantic": "zero"
+      },
+      {
+        "kind": "flag",
+        "width": 1,
+        "field": "0x15b",
+        "value": 0,
+        "semantic": "zero"
+      },
+      {
+        "kind": "signed",
+        "width": 14,
+        "field": "0x15c",
+        "value": 0,
+        "semantic": "zero"
+      },
+      {
+        "kind": "flag",
+        "width": 1,
+        "field": "0x15d",
+        "value": 0,
+        "semantic": "zero"
+      },
+      {
+        "kind": "flag",
+        "width": 1,
+        "field": "0x203",
+        "value": 0,
+        "semantic": "zero"
+      },
+      {
+        "kind": "flag",
+        "width": 1,
+        "field": "0x204",
+        "value": 0,
+        "semantic": "zero"
+      },
+      {
+        "kind": "flag",
+        "width": 1,
+        "field": "0x15f",
+        "value": 0,
+        "semantic": "zero"
+      },
+      {
+        "kind": "signed",
+        "width": 5,
+        "field": "0x162",
+        "value": 0,
+        "semantic": "zero"
+      },
+      {
+        "kind": "flag",
+        "width": 1,
+        "field": "0x163",
+        "value": 0,
+        "semantic": "zero"
+      },
+      {
+        "kind": "flag",
+        "width": 1,
+        "field": "0x164",
+        "value": 0,
+        "semantic": "zero"
+      },
+      {
+        "kind": "flag",
+        "width": 1,
+        "field": "0x165",
+        "value": 0,
+        "semantic": "zero"
+      },
+      {
+        "kind": "signed",
+        "width": 3,
+        "field": "0x166",
+        "value": 0,
+        "semantic": "zero"
+      },
+      {
+        "kind": "signed",
+        "width": 5,
+        "field": "0x167",
+        "value": 0,
+        "semantic": "zero"
+      },
+      {
+        "kind": "flag",
+        "width": 1,
+        "field": "0x168",
+        "value": 0,
+        "semantic": "zero"
+      },
+      {
+        "kind": "flag",
+        "width": 1,
+        "field": "0x169",
+        "value": 0,
+        "semantic": "zero"
+      }
+    ],
+    "post_players": [
+      {
+        "kind": "zero",
+        "width": 4,
+        "field": "0x16a",
+        "value": 0,
+        "semantic": "zero"
+      },
+      {
+        "kind": "zero",
+        "width": 3,
+        "field": "0x16b",
+        "value": 0,
+        "semantic": "zero"
+      },
+      {
+        "kind": "positive",
+        "width": 4,
+        "field": "0x170",
+        "value": 0,
+        "semantic": "zero"
+      }
+    ]
+  },
+  "24": {
+    "prefix": [
+      {
+        "kind": "positive",
+        "width": 21,
+        "field": "0x11c",
+        "value": 1000000,
+        "semantic": "own_id"
+      },
+      {
+        "kind": "positive",
+        "width": 21,
+        "field": "0x11d",
+        "value": 0,
+        "semantic": "zero"
+      },
+      {
+        "kind": "flag",
+        "width": 1,
+        "field": "0x11e",
+        "value": 0,
+        "semantic": "zero"
+      },
+      {
+        "kind": "flag",
+        "width": 1,
+        "field": "0x121",
+        "value": 0,
+        "semantic": "zero"
+      },
+      {
+        "kind": "positive",
+        "width": 13,
+        "field": "0x127",
+        "value": 0,
+        "semantic": "zero"
+      },
+      {
+        "kind": "flag",
+        "width": 1,
+        "field": "0x128",
+        "value": 0,
+        "semantic": "zero"
+      },
+      {
+        "kind": "flag",
+        "width": 1,
+        "field": "0x129",
+        "value": 0,
+        "semantic": "zero"
+      },
+      {
+        "kind": "positive",
+        "width": 3,
+        "field": "0x12a",
+        "value": 0,
+        "semantic": "zero"
+      },
+      {
+        "kind": "flag",
+        "width": 1,
+        "field": "0x12b",
+        "value": 0,
+        "semantic": "zero"
+      },
+      {
+        "kind": "signed",
+        "width": 7,
+        "field": "0x12c",
+        "value": -1,
+        "semantic": "zero"
+      },
+      {
+        "kind": "signed",
+        "width": 7,
+        "field": "0x12c",
+        "value": -1,
+        "semantic": "zero"
+      },
+      {
+        "kind": "signed",
+        "width": 7,
+        "field": "0x12c",
+        "value": -1,
+        "semantic": "zero"
+      },
+      {
+        "kind": "signed",
+        "width": 7,
+        "field": "0x12c",
+        "value": -1,
+        "semantic": "zero"
+      },
+      {
+        "kind": "signed",
+        "width": 7,
+        "field": "0x12c",
+        "value": -1,
+        "semantic": "zero"
+      },
+      {
+        "kind": "flag",
+        "width": 1,
+        "field": "0x12d",
+        "value": 0,
+        "semantic": "zero"
+      },
+      {
+        "kind": "signed",
+        "width": 5,
+        "field": "0x12e",
+        "value": -1,
+        "semantic": "zero"
+      },
+      {
+        "kind": "flag",
+        "width": 1,
+        "field": "0x12f",
+        "value": 0,
+        "semantic": "zero"
+      },
+      {
+        "kind": "flag",
+        "width": 1,
+        "field": "0x12f",
+        "value": 0,
+        "semantic": "zero"
+      },
+      {
+        "kind": "flag",
+        "width": 1,
+        "field": "0x12f",
+        "value": 0,
+        "semantic": "zero"
+      },
+      {
+        "kind": "flag",
+        "width": 1,
+        "field": "0x12f",
+        "value": 0,
+        "semantic": "zero"
+      }
+    ],
+    "map_tail": [
+      {
+        "kind": "zero",
+        "width": 4,
+        "field": "0x19b",
+        "value": 0,
+        "semantic": "zero"
+      },
+      {
+        "kind": "zero",
+        "width": 4,
+        "field": "0x131",
+        "value": 0,
+        "semantic": "zero"
+      },
+      {
+        "kind": "zero",
+        "width": 4,
+        "field": "0x133",
+        "value": 0,
+        "semantic": "zero"
+      }
+    ],
+    "own_player": [
+      {
+        "kind": "positive",
+        "width": 12,
+        "field": "0x139",
+        "value": 0,
+        "semantic": "zero"
+      },
+      {
+        "kind": "positive",
+        "width": 3,
+        "field": "0x13a",
+        "value": 0,
+        "semantic": "zero"
+      },
+      {
+        "kind": "positive",
+        "width": 13,
+        "field": "0x13b",
+        "value": 0,
+        "semantic": "zero"
+      },
+      {
+        "kind": "flag",
+        "width": 1,
+        "field": "0x13c",
+        "value": 0,
+        "semantic": "zero"
+      },
+      {
+        "kind": "flag",
+        "width": 1,
+        "field": "0x13d",
+        "value": 0,
+        "semantic": "zero"
+      },
+      {
+        "kind": "zero",
+        "width": 3,
+        "field": "0x13e",
+        "value": 0,
+        "semantic": "zero"
+      },
+      {
+        "kind": "flag",
+        "width": 1,
+        "field": "0x141",
+        "value": 0,
+        "semantic": "zero"
+      }
+    ],
+    "player": [
+      {
+        "kind": "positive",
+        "width": 6,
+        "field": "0x144",
+        "value": 0,
+        "semantic": "zero"
+      },
+      {
+        "kind": "flag",
+        "width": 1,
+        "field": "0x145",
+        "value": 0,
+        "semantic": "zero"
+      },
+      {
+        "kind": "flag",
+        "width": 1,
+        "field": "0x146",
+        "value": 0,
+        "semantic": "zero"
+      },
+      {
+        "kind": "flag",
+        "width": 1,
+        "field": "0x148",
+        "value": 1,
+        "semantic": "zero"
+      },
+      {
+        "kind": "flag",
+        "width": 1,
+        "field": "0x149",
+        "value": 0,
+        "semantic": "zero"
+      },
+      {
+        "kind": "flag",
+        "width": 1,
+        "field": "0x14a",
+        "value": 0,
+        "semantic": "zero"
+      },
+      {
+        "kind": "flag",
+        "width": 1,
+        "field": "0x14d",
+        "value": 0,
+        "semantic": "zero"
+      },
+      {
+        "kind": "flag",
+        "width": 1,
+        "field": "0x150",
+        "value": 0,
+        "semantic": "zero"
+      },
+      {
+        "kind": "flag",
+        "width": 1,
+        "field": "0x152",
+        "value": 0,
+        "semantic": "zero"
+      },
+      {
+        "kind": "zero",
+        "width": 3,
+        "field": "0x155",
+        "value": 0,
+        "semantic": "zero"
+      },
+      {
+        "kind": "flag",
+        "width": 1,
+        "field": "0x156",
+        "value": 0,
+        "semantic": "zero"
+      },
+      {
+        "kind": "flag",
+        "width": 1,
+        "field": "0x157",
+        "value": 0,
+        "semantic": "zero"
+      },
+      {
+        "kind": "flag",
+        "width": 1,
+        "field": "0x158",
+        "value": 0,
+        "semantic": "zero"
+      },
+      {
+        "kind": "flag",
+        "width": 1,
+        "field": "0x15b",
+        "value": 0,
+        "semantic": "zero"
+      },
+      {
+        "kind": "signed",
+        "width": 14,
+        "field": "0x15c",
+        "value": 0,
+        "semantic": "zero"
+      },
+      {
+        "kind": "flag",
+        "width": 1,
+        "field": "0x15d",
+        "value": 0,
+        "semantic": "zero"
+      },
+      {
+        "kind": "flag",
+        "width": 1,
+        "field": "0x203",
+        "value": 0,
+        "semantic": "zero"
+      },
+      {
+        "kind": "flag",
+        "width": 1,
+        "field": "0x204",
+        "value": 0,
+        "semantic": "zero"
+      },
+      {
+        "kind": "flag",
+        "width": 1,
+        "field": "0x15f",
+        "value": 0,
+        "semantic": "zero"
+      },
+      {
+        "kind": "signed",
+        "width": 5,
+        "field": "0x162",
+        "value": 0,
+        "semantic": "zero"
+      },
+      {
+        "kind": "flag",
+        "width": 1,
+        "field": "0x163",
+        "value": 0,
+        "semantic": "zero"
+      },
+      {
+        "kind": "flag",
+        "width": 1,
+        "field": "0x164",
+        "value": 0,
+        "semantic": "zero"
+      },
+      {
+        "kind": "flag",
+        "width": 1,
+        "field": "0x165",
+        "value": 0,
+        "semantic": "zero"
+      },
+      {
+        "kind": "signed",
+        "width": 3,
+        "field": "0x166",
+        "value": 0,
+        "semantic": "zero"
+      },
+      {
+        "kind": "signed",
+        "width": 5,
+        "field": "0x167",
+        "value": 0,
+        "semantic": "zero"
+      },
+      {
+        "kind": "flag",
+        "width": 1,
+        "field": "0x168",
+        "value": 0,
+        "semantic": "zero"
+      },
+      {
+        "kind": "flag",
+        "width": 1,
+        "field": "0x169",
+        "value": 0,
+        "semantic": "zero"
+      }
+    ],
+    "post_players": [
+      {
+        "kind": "zero",
+        "width": 4,
+        "field": "0x16a",
+        "value": 0,
+        "semantic": "zero"
+      },
+      {
+        "kind": "zero",
+        "width": 3,
+        "field": "0x16b",
+        "value": 0,
+        "semantic": "zero"
+      }
+    ]
+  },
+  "projectile": [
+    {
+      "kind": "positive",
+      "width": 16,
+      "field": "0x117",
+      "value": 1500,
+      "semantic": "x"
+    },
+    {
+      "kind": "positive",
+      "width": 16,
+      "field": "0x117",
+      "value": 1800,
+      "semantic": "y"
+    },
+    {
+      "kind": "zero",
+      "width": 4,
+      "field": "0x118",
+      "value": 0,
+      "semantic": "zero"
+    },
+    {
+      "kind": "variable",
+      "width": 3,
+      "field": "0x119",
+      "value": 0,
+      "semantic": "owner"
+    },
+    {
+      "kind": "positive",
+      "width": 2,
+      "field": "0x11a",
+      "value": 0,
+      "semantic": "zero"
+    },
+    {
+      "kind": "flag",
+      "width": 1,
+      "field": "0x203",
+      "value": 0,
+      "semantic": "zero"
+    },
+    {
+      "kind": "flag",
+      "width": 1,
+      "field": "0x204",
+      "value": 0,
+      "semantic": "zero"
+    },
+    {
+      "kind": "flag",
+      "width": 1,
+      "field": "0x2e",
+      "value": 0,
+      "semantic": "zero"
+    },
+    {
+      "kind": "positive",
+      "width": 3,
+      "field": "0x1d1",
+      "value": 0,
+      "semantic": "state"
+    },
+    {
+      "kind": "flag",
+      "width": 1,
+      "field": "0x1d2",
+      "value": 0,
+      "semantic": "zero"
+    },
+    {
+      "kind": "flag",
+      "width": 1,
+      "field": "0x1d6",
+      "value": 0,
+      "semantic": "zero"
+    },
+    {
+      "kind": "positive",
+      "width": 10,
+      "field": "0x1dd",
+      "value": 100,
+      "semantic": "progress"
+    },
+    {
+      "kind": "flag",
+      "width": 1,
+      "field": "0x1de",
+      "value": 0,
+      "semantic": "zero"
+    },
+    {
+      "kind": "positive",
+      "width": 9,
+      "field": "0x1e1",
+      "value": 45,
+      "semantic": "angle"
+    },
+    {
+      "kind": "flag",
+      "width": 1,
+      "field": "0x1e2",
+      "value": 0,
+      "semantic": "zero"
+    },
+    {
+      "kind": "positive",
+      "width": 5,
+      "field": "0x1e4",
+      "value": 0,
+      "semantic": "zero"
+    },
+    {
+      "kind": "flag",
+      "width": 1,
+      "field": "0x1f0",
+      "value": 0,
+      "semantic": "zero"
+    }
+  ]
+}

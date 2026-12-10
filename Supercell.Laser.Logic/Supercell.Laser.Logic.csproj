@@ -1,0 +1,9 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <ItemGroup>
+    <EmbeddedResource Include="Battle/Arena/v69_battle_schema.json" />
+    <EmbeddedResource Include="Battle/Arena/v69_character_schema.json" />
+    <EmbeddedResource Include="Battle/Arena/v70_battle_schema.json" />
+    <EmbeddedResource Include="Battle/Arena/v70_character_schema.json" />
+    <ProjectReference Include="../Supercell.Laser.Titan/Supercell.Laser.Titan.csproj" />
+  </ItemGroup>
+</Project>
